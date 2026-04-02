@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Mac system files
+.DS_Store
+
+# Data files (optional - keep raw data local if large)
+data/raw/
+data/processed/
+
+# Logs
+*.log
+
+# Environment variables
+.env
